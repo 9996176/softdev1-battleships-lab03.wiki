@@ -13,6 +13,14 @@ Platform: PC
 Visual style: Gritty, photorealistic  
 Audio style: Loud, atmospheric, realistic  
 
+# Game screens and flow
+
+...
+
+# User Interface
+
+...
+
 # Gameplay
 
 Each player is allocated 5 ships each, each ship slightly larger than the last (by one tile size).
