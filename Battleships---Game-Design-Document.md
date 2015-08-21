@@ -21,6 +21,8 @@ Both players set their ships in whatever formation they choose, adhering to the 
 
 On a turn by turn basis, Player 1 calls out a tile co-ordinate to fire a missile strike on, and Player 2 needs to respond with either 'hit', or 'miss' depending on whether or not the missile hits Player 2's ship. Player 1 then tracks this result on their own board, before Player 2 gets their turn.
 
+When a ship is destroyed, a player must announce this with something similar to: "You sunk my battleship."
+
 The first one to knock out the other player's fleet by destroying all their ships (every tile of every ship is 'hit') is the winner.
 
 Players are not allowed to move their ships once the game has started, nor are they allowed to lie about hits/misses.
