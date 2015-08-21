@@ -19,7 +19,33 @@ Audio style: Loud, atmospheric, realistic
 
 # User Interface
 
-...
+**Main Menu**
+
+5 buttons - Start Game, How to Play, Options, High Score and Quit
+
+**How to Play**
+
+Game objective and controller layout
+
+**Options**
+
+Video and audio settings and key binding option
+
+**View High Scores**
+
+List of Previous high scores
+
+**Set up Screen**
+
+Players board with ships on side of the screen for selection and placement
+
+**Gameplay**
+
+On top is Players board with 5 allocated ships and below the enemies board displaying hit and miss markers.
+
+Each time a player marks the correct coordinate, audio of explosion sounds and a red hit marker is placed in the location selected.
+
+Each time a player marks an Incorrect coordinate, audio of a misfire sounds and a white hit marker is place in the location selected.
 
 # Gameplay
 
