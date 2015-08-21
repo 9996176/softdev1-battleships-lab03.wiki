@@ -24,3 +24,19 @@ On a turn by turn basis, Player 1 calls out a tile co-ordinate to fire a missile
 The first one to knock out the other player's fleet by destroying all their ships (every tile of every ship is 'hit') is the winner.
 
 Players are not allowed to move their ships once the game has started, nor are they allowed to lie about hits/misses.
+
+# Assets Needed
+
+**Images/Textures:**
+* Ships
+  * 1 per ship type (5 total)
+* Water
+* Hit graphic
+* Miss graphic
+* Sunken ships (1 per ship type again)
+
+**Sounds:**
+* Ambient sound
+* Missile firing
+* Hit sound
+* Miss sound
