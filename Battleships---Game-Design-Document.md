@@ -1,3 +1,6 @@
-# Team Names:
+# Team and Title:
+
+**Battleships**
 
 Jason Salopek
+Andrew Jose
